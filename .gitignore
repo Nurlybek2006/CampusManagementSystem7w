@@ -5,6 +5,7 @@ obj/
 TestResults/
 publish/
 artifacts/
+tmp/
 logs/
 playwright-report/
 test-results/

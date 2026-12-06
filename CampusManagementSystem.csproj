@@ -22,6 +22,7 @@
     <Compile Remove="CampusManagementSystem.Tests\**\*.cs" />
     <Content Remove="CampusManagementSystem.Tests\**\*" />
     <None Remove="CampusManagementSystem.Tests\**\*" />
+    <Content Update="wwwroot\uploads\**\*" CopyToPublishDirectory="Never" />
   </ItemGroup>
 
 </Project>

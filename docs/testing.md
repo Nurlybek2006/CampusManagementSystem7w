@@ -98,6 +98,8 @@ dotnet test CampusManagementSystem.slnx -c Release --no-build
 
 Playwright 1.57 + installed Chrome арқылы бір serial suite ішінде 22 distinct UI state тексерілді. Kestrel Production smoke curl арқылы Home, static assets, Register, invalid login, Admin login, Create, Search, 404 және headers тексерді. 30 файлдың әрқайсысы бөлек көрініс немесе нақты command output; бір сурет бірнеше атпен көшірілмеді.
 
+**Соңғы UI түзетуі (SVG навигация):** навигациядағы Unicode glyph белгішелері inline SVG-ге ауыстырылғаннан кейін тек жеңіл тексеру жасалды: Release build (0 warning, 0 error), publish қайта жасалды, Production/Kestrel шағын smoke (Home, CSS, JS, Students — 200; SVG белгішелер HTML-де бар). `01-dashboard-light.png`, `02-dashboard-dark.png`, `22-mobile-responsive.png` нақты Chrome арқылы қайта түсірілді; скриншоттар саны 30 болып қалды. 52/52 xUnit және 1/1 Playwright нәтижесі — SVG өзгерісіне дейінгі алдыңғы сессия нәтижесі, олар қайта орындалған жоқ.
+
 ## Белгілі шектеулер
 
 FAIL жоқ, бірақ NOT TESTED сценарийлері PASS деп жасанды белгіленген жоқ. IIS, breakpoint/watch, full backup restore, нақты exception injection және толық Production CRUD орындалмаған.
