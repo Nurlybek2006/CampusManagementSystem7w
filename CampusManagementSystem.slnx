@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CampusManagementSystem.csproj" />
+  <Project Path="CampusManagementSystem.Tests/CampusManagementSystem.Tests.csproj" />
+</Solution>

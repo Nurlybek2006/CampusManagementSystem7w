@@ -1,0 +1,11 @@
+@model CampusManagementSystem.ViewModels.CreateStudentViewModel
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="form-grid">
+    <div><label asp-for="FirstName" class="form-label"></label><input asp-for="FirstName" class="form-control" /><span asp-validation-for="FirstName" class="text-danger"></span></div>
+    <div><label asp-for="LastName" class="form-label"></label><input asp-for="LastName" class="form-control" /><span asp-validation-for="LastName" class="text-danger"></span></div>
+    <div><label asp-for="Specialty" class="form-label"></label><input asp-for="Specialty" class="form-control" list="specialties" /><span asp-validation-for="Specialty" class="text-danger"></span></div>
+    <div><label asp-for="Course" class="form-label"></label><input asp-for="Course" class="form-control" /><span asp-validation-for="Course" class="text-danger"></span></div>
+    <div class="full"><label asp-for="Email" class="form-label"></label><input asp-for="Email" class="form-control" /><span asp-validation-for="Email" class="text-danger"></span></div>
+    <div class="full"><label asp-for="ProfileImage" class="form-label"></label><input asp-for="ProfileImage" class="form-control image-input" accept="image/jpeg,image/png" /><span asp-validation-for="ProfileImage" class="text-danger"></span><small class="form-hint">JPEG немесе PNG, ең көбі 2 МБ.</small><div class="preview-wrap"><img id="imagePreview" alt="Суретті алдын ала көру" hidden /><button type="button" id="clearImage" class="btn btn-sm btn-outline-danger" hidden>Суретті алып тастау</button></div></div>
+</div>
+<datalist id="specialties"><option value="Ақпараттық жүйелер"></option><option value="Бағдарламалық инженерия"></option><option value="Киберқауіпсіздік"></option><option value="Компьютерлік ғылымдар"></option><option value="Жасанды интеллект"></option><option value="Data Science"></option></datalist>

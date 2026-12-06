@@ -1,0 +1,10 @@
+@model CampusManagementSystem.ViewModels.DashboardViewModel
+@{ ViewData["Title"] = "Басты бет"; }
+<section class="page-heading"><div><p class="eyebrow">БАСҚАРУ ПАНЕЛІ</p><h1>Қайырлы күн!</h1><p>Campus Management System жүйесінің ағымдағы көрсеткіштері.</p></div></section>
+<div class="stat-grid">
+    <article class="stat-card"><span class="stat-icon blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M8 9h8M10 13h4M12 17v2" /></svg></span><div><small>Жалпы студенттер</small><strong>@Model.TotalStudents</strong></div></article>
+    <article class="stat-card"><span class="stat-icon violet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2" /></svg></span><div><small>Мамандықтар</small><strong>@Model.SpecialtyCount</strong></div></article>
+    <article class="stat-card"><span class="stat-icon green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg></span><div><small>Аватары бар</small><strong>@Model.WithAvatarCount</strong></div></article>
+    <article class="stat-card"><span class="stat-icon amber"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" /><path d="M12 8v5M12 16h.01" /></svg></span><div><small>Аватары жоқ</small><strong>@Model.WithoutAvatarCount</strong></div></article>
+</div>
+<section class="panel mt-4"><div class="panel-heading"><div><h2>Жылдам әрекеттер</h2><p>Студенттерді іздеңіз немесе тізімді басқарыңыз.</p></div></div><div class="d-flex gap-2 flex-wrap"><a class="btn btn-primary" asp-controller="Students" asp-action="Index">Студенттер тізімі</a>@if(User.IsInRole("Admin")){<a class="btn btn-outline-primary" asp-controller="Students" asp-action="Create">Жаңа студент қосу</a>}</div></section>

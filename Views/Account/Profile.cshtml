@@ -1,0 +1,3 @@
+@model CampusManagementSystem.Models.ApplicationUser
+@{ ViewData["Title"] = "Профиль"; var initial = (Model.DisplayName ?? Model.Email ?? "П").FirstOrDefault(); }
+<section class="profile-card panel"><div class="profile-hero"><div class="profile-avatar initials">@initial</div><div><p class="eyebrow">МЕНІҢ ПРОФИЛІМ</p><h1>@(Model.DisplayName ?? "Пайдаланушы")</h1><p>@Model.Email</p></div></div><dl class="profile-details"><div><dt>Электрондық пошта</dt><dd>@Model.Email</dd></div><div><dt>Аккаунт күйі</dt><dd>Белсенді</dd></div></dl><div class="form-actions"><a class="btn btn-outline-secondary" asp-controller="Home" asp-action="Index">Басты бетке қайту</a></div></section>

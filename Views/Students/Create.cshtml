@@ -1,0 +1,5 @@
+@model CampusManagementSystem.ViewModels.CreateStudentViewModel
+@{ ViewData["Title"] = "Студент қосу"; }
+<section class="page-heading"><div><p class="eyebrow">ЖАҢА ЖАЗБА</p><h1>Студент қосу</h1><p>Студенттің негізгі деректерін толтырыңыз.</p></div></section>
+<form asp-action="Create" method="post" enctype="multipart/form-data" class="panel form-panel"><partial name="_StudentForm" model="Model" /><div class="form-actions"><a class="btn btn-outline-secondary" asp-action="Index">Бас тарту</a><button class="btn btn-primary">Сақтау</button></div></form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

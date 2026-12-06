@@ -1,0 +1,5 @@
+@model CampusManagementSystem.ViewModels.EditStudentViewModel
+@{ ViewData["Title"] = "Студентті өңдеу"; }
+<section class="page-heading"><div><p class="eyebrow">ДЕРЕКТЕРДІ ЖАҢАРТУ</p><h1>Студентті өңдеу</h1><p>Жаңа сурет таңдалмаса, бұрынғы аватар сақталады.</p></div></section>
+<form asp-action="Edit" asp-route-id="@Model.Id" method="post" enctype="multipart/form-data" class="panel form-panel"><input asp-for="Id" type="hidden" /><input asp-for="ExistingImagePath" type="hidden" />@if(Model.ExistingImagePath is not null){<img class="profile-avatar mb-3" src="@Model.ExistingImagePath" alt="Ағымдағы профиль суреті" />}<partial name="_StudentForm" model="Model" /><div class="form-actions"><a class="btn btn-outline-secondary" asp-action="Details" asp-route-id="@Model.Id">Бас тарту</a><button class="btn btn-primary">Өзгерістерді сақтау</button></div></form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

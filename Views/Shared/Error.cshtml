@@ -1,0 +1,12 @@
+﻿@model ErrorViewModel
+@{ ViewData["Title"] = "Қате"; }
+<section class="empty-state panel">
+    <div class="empty-icon" aria-hidden="true">!</div>
+    <h1>Сұрауды орындау мүмкін болмады</h1>
+    <p>Қате пайда болды. Кейінірек қайталап көріңіз.</p>
+    @if (Model.ShowRequestId)
+    {
+        <p><small>Сұрау идентификаторы: <code>@Model.RequestId</code></small></p>
+    }
+    <a class="btn btn-primary" asp-controller="Home" asp-action="Index">Басты бетке қайту</a>
+</section>

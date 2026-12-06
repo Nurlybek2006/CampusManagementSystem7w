@@ -1,0 +1,16 @@
+@{
+    var code = ViewData["StatusCode"] as int? ?? 404;
+    ViewData["Title"] = $"{code} қатесі";
+    var message = code switch
+    {
+        403 => "Бұл бетке кіруге рұқсатыңыз жоқ.",
+        404 => "Сұралған бет табылмады.",
+        _ => "Сұрауды өңдеу кезінде қате пайда болды."
+    };
+}
+<section class="empty-state panel">
+    <div class="empty-icon" aria-hidden="true">@code</div>
+    <h1>@message</h1>
+    <p>Мекенжайды тексеріңіз немесе басты бетке қайтыңыз.</p>
+    <a class="btn btn-primary" asp-controller="Home" asp-action="Index">Басты бетке қайту</a>
+</section>
